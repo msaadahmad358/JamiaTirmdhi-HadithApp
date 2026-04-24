@@ -16,7 +16,7 @@ const String contactEmail = 'hafizapps@gmail.com';
 const String website = 'hafizapps.com';
 
 // Paths
-const String jsonPath = 'assets/json/sahihmuslimdata.json';
+const String jsonPath = 'assets/json/altirmdhidata.json';
 
 // UI Constants
 const double cardRadius = 20;
